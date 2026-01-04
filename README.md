@@ -7,7 +7,7 @@ I'm a final-year Computer Science & Engineering student at **BUET**, passionate 
 ### 🚀 About Me
 
 - 🎓 **Education:** B.Sc. in CSE at Bangladesh University of Engineering and Technology (BUET).
-- 🏆 **Achievements:** Dean's List Awardee, Top rankings in IUPCs.
+- 🏆 **Achievements:** Top rankings in IUPCs, Datathons.
 - 💻 **Competitive Programming:** 
   - **Codeforces:** [AlMuhitMuhtadi](https://codeforces.com/profile/AlMuhitMuhtadi) (Max Rating: 1771, Expert)
   - **Solved:** 2000+ problems across various platforms.
