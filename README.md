@@ -11,7 +11,7 @@ I'm a final-year Computer Science & Engineering student at **BUET**, passionate 
 - 💻 **Competitive Programming:** 
   - **Codeforces:** [AlMuhitMuhtadi](https://codeforces.com/profile/AlMuhitMuhtadi) (Max Rating: 1771, Expert)
   - **Solved:** 2000+ problems across various platforms.
-- 🔭 **Currently working on:** Advanced RAG systems and Bioinformatics research.
+- 🔭 **Currently working on:** Signal Processing, Cyber Security and Bioinformatics research.
 
 ---
 
